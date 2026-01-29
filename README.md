@@ -1,1 +1,1 @@
-# Focus-Timer-Android-i-in-modern-Jetpack-Compose-pomodro-sayaci-ornegi
+# Focus-Timer-Android-icin-modern-Jetpack-Compose-pomodro-sayaci-ornegi
