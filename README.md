@@ -2,7 +2,7 @@ Focus Timer, Android için modern Jetpack Compose ve Material Design 3 kullanıl
 
 Standart sıkıcı sayaçlar yerine; renk geçişleri, dairesel ilerleme grafikleri ve başarı anında devreye giren parçacık efektleri (konfeti) ile odaklanmayı keyifli hale getirir.
 
-(Not: Buraya uygulamanın ekran görüntüsünü veya GIF'ini eklemenizi öneririm)
+
 
 ✨ Özellikler
 🎨 Dinamik Renk Geçişi: Kalan süreye göre değişen görsel geri bildirim:
